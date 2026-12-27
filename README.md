@@ -142,7 +142,7 @@ keywords = {Preconditioning, Iterative solvers, Fictitious domain method, Non-ma
 ## Authors and Contact
 
 This repository is developed and maintained by:
-- [Marco Feder](https://www.math.sissa.it/users/marco-feder) ([@fdrmrc](https://github.com/fdrmrc)), Numerical Analysis Group, Pisa - Università di Pisa, IT
+- [Marco Feder](https://fdrmrc.github.io/) ([@fdrmrc](https://github.com/fdrmrc)), Numerical Analysis Group, Pisa - Università di Pisa, IT
 - [Federica Mugnaioni](https://numpi.dm.unipi.it/people/federica-mugnaioni/) ([@federica-mugnaioni](https://github.com/federica-mugnaioni)), Numerical Analysis Group, Pisa - Scuola Normale Superiore, Pisa, IT
 
 For special requests, you can either contact the authors by email or open an issue.
